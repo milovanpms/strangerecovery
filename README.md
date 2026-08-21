@@ -2,7 +2,7 @@
 
 **A recording crashed after an OBS cut-off? Strange Recovery helps you rebuild broken MP4 files in one click, with a simple interface for non-technical users.**
 
-**Strange Recovery** is a desktop tool based on `untrunc` that repairs MP4 files affected by missing moov atom (typically after an unexpected OBS shutdown). It supports drag-and-drop, stores a reference sample, provides FR/EN UI, and includes repair logs for troubleshooting.
+**Strange Recovery** is a desktop tool based on `untrunc` that repairs MP4 files affected by missing moov atom (typically after an unexpected OBS shutdown). It supports drag-and-drop, stores a reference sample, and includes repair logs for troubleshooting.
 
 <p align="center">
   <img src="https://img.shields.io/badge/vibecoded-Claude-orange"/>
